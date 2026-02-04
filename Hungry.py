@@ -4,5 +4,7 @@ if hugry == "yes":
     print("Eat pizza")
     print("Eat burger")
 else:
-    print("Hungry")
-
+    thirsty = input("Are you thirsty? ")
+    if thirsty == "yes":
+        print("drink water")
+ 
