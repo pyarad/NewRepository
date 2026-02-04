@@ -5,5 +5,5 @@ if hugry == "yes":
     print("Eat burger")
     print("Eat fries")
 else:
-    print("Do your homework")
+    print("Hungry")
 
